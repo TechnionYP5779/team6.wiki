@@ -26,4 +26,4 @@ Welcome to the team6 wiki!
 HadadIdan: 9.12 - 15.12 I would like vacation ( I have a test)
 
 
-MichaelShohat: 11.11 - 17.11 - preferred vacation (Test on the 21.11), midterms not yet scheduled.  
+MichaelShohat: 14.11 - 21.11 - preferred vacation (Test on the 21.11), midterm quizzes: 13/12, 17/1 (automata and formal languages), 23/12 (computation) 
