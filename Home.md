@@ -31,4 +31,6 @@ MichaelShohat: 14.11 - 21.11 - preferred vacation (Test on the 21.11), midterm q
 
 Eyal Faygen: 20-26.1.19 - last week of the semester.
 
-Nitzan810: 13.1 - 19.1 - 1 week before the end of the semester, due to a test on the last week. 
+Nitzan810: 13.1 - 19.1 - 1 week before the end of the semester, due to a test on the last week.
+
+IlanitSmul: 6.1-12.1 
