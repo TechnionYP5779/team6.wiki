@@ -6,7 +6,7 @@ Welcome to the team6 wiki!
 - Project ideas.
 - Clarify things about issues. 
 
-**Hours log:**
+
 [Hour log](https://docs.google.com/spreadsheets/d/e/2PACX-1vTkgAc-bo_sSyBKYEuPM4s_eYudKpMVEQN1IC56nvyxg50XWI07jH9LZrBrp_xInBClupGqF6ECSfnV/pubhtml).
 
 **Individual schedules and timeoff:**
