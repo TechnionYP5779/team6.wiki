@@ -1,7 +1,14 @@
 Welcome to the team6 wiki!
 
 
-**individual schedules and timeoff:**
+
+**Things to talk about - 14/11/18:**
+- Project ideas.
+- Clarify things about issues. 
+
+
+
+**Individual schedules and timeoff:**
 
 HadadIdan: 9.12 - 15.12 I would like vacation ( I have a test)
 
