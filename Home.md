@@ -10,18 +10,18 @@ Welcome to the team6 wiki!
 
 **Individual schedules and timeoff:**
 
-HadadIdan: 9.12 - 15.12 I would like vacation ( I have a test)
+- HadadIdan: 9.12 - 15.12 I would like vacation ( I have a test)
 
 
-MichaelShohat: 14.11 - 21.11 - preferred vacation (Test on the 21.11), midterm quizzes: 13/12, 17/1 (automata and formal languages), 23/12 (computation) 
+- MichaelShohat: 14.11 - 21.11 - preferred vacation (Test on the 21.11), midterm quizzes: 13/12, 17/1 (automata and formal languages), 23/12 (computation) 
 
 
-Eyal Faygen: 20-26.1.19 - last week of the semester.
+- Eyal Faygen: 20-26.1.19 - last week of the semester.
 
-Nitzan: 13.1 - 19.1 - 1 week before the end of the semester, due to a test on the last week.
+- Nitzan: 13.1 - 19.1 - 1 week before the end of the semester, due to a test on the last week.
 
-IlanitSmul: 6.1-12.1 
+- IlanitSmul: 6.1-12.1 
 
-Or Yasso: 23.12-29.12 - test on 27.12
+- Or Yasso: 23.12-29.12 - test on 27.12
 
-Elizabeth : 20.11 - 27.11
+- Elizabeth : 20.11 - 27.11
