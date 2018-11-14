@@ -16,3 +16,5 @@ Nitzan: 13.1 - 19.1 - 1 week before the end of the semester, due to a test on th
 IlanitSmul: 6.1-12.1 
 
 Or Yasso: 23.12-29.12 - test on 27.12
+
+Elizabeth : 20.11 - 27.11
