@@ -1,1 +1,0 @@
-Integrate github issues with eclipse
