@@ -7,7 +7,7 @@ Welcome to the team6 wiki!
 - Clarify things about issues. 
 
 
-[Hour log](https://docs.google.com/spreadsheets/d/e/2PACX-1vTkgAc-bo_sSyBKYEuPM4s_eYudKpMVEQN1IC56nvyxg50XWI07jH9LZrBrp_xInBClupGqF6ECSfnV/pubhtml).
+[Hour log](https://docs.google.com/spreadsheets/d/e/2PACX-1vTkgAc-bo_sSyBKYEuPM4s_eYudKpMVEQN1IC56nvyxg50XWI07jH9LZrBrp_xInBClupGqF6ECSfnV/pubhtml). - outdated, will integrate into personal progress issues.
 
 **Individual schedules and timeoff:**
 
