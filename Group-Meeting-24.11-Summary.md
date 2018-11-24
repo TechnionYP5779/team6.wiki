@@ -14,3 +14,32 @@
 ### Sprint 1:
 #### 1) need to understand which types of users will use the "parking" project.
 #### 2) need to learn how to set up a server which will save the information about users.
+
+### Classes Summary:
+
+#### Parking Class:
+ID
+
+Address (City,Street, etc)
+
+
+#### Renter Class:
+Occupied Parking Areas map
+
+Free Parking Areas map
+
+Renting_To function
+
+Rental insurance function
+
+#### Tenant Class
+
+Renting_From function
+
+Cancellation of renting function
+
+#### Manager Class (Linking Renter and Tenant classes)
+
+Free Parking Areas maps.
+
+Users map.
