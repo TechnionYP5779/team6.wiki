@@ -1,0 +1,2 @@
+[some text for testing](https://github.com/TechnionYP5779/team6/wiki/Instructions-for-import-the-%22Clean-Up-Profile%22-into-Eclipse)
+[another text for testing](https://github.com/TechnionYP5779/team6/wiki/Integrate-github-issues-with-eclipse)
