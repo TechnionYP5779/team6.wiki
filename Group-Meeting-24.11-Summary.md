@@ -3,13 +3,13 @@
 ## Sprint 1
 
 ### Open Issues:
-#38 current code covarage is 55.9%, assigned 4 unit tests that should cover the rest. [#135](#135) [#141](#141) [#143](#143) [#144](#144)
+[#38](https://github.com/TechnionYP5779/team6/issues/38) current code covarage is 55.9%, assigned 4 unit tests that should cover the rest. [#135](https://github.com/TechnionYP5779/team6/issues/135) [#141](https://github.com/TechnionYP5779/team6/issues/141) [#143](https://github.com/TechnionYP5779/team6/issues/143) [#144](https://github.com/TechnionYP5779/team6/issues/144)
 
-#75 assigned Michael, Idan and Elizabeth to document needed classes.
+[#75](https://github.com/TechnionYP5779/team6/issues/75) assigned Michael, Idan and Elizabeth to document needed classes.
 
-#76 assaigned Eyal and Nitzan to reopen and close issues.
+[#76](https://github.com/TechnionYP5779/team6/issues/76) assaigned Eyal and Nitzan to reopen and close issues.
 
-#107 Talked about this issue and clarified what we believe it to mean - to find small classes with specific ussage, and put them in fluent.ly.
+[#107](https://github.com/TechnionYP5779/team6/issues/107) Talked about this issue and clarified what we believe it to mean - to find small classes with specific ussage, and put them in fluent.ly.
 
 ### Sprint 1:
 
