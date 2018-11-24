@@ -43,3 +43,5 @@ Cancellation of renting function
 Free Parking Areas maps.
 
 Users map.
+
+Meeting Duration: 2 hours.
