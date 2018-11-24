@@ -1,4 +1,4 @@
-# Yearly Project: Team 6
+# Team 6
 * [Home][home] 
 * Group meetengs
     * [group meeting 24.11][meeting1]
