@@ -25,4 +25,4 @@ Welcome to the team6 wiki!
 
 - Or Yasso: 23.12-29.12 - test on 27.12
 
-- Elizabeth : 20.11 - 27.11
+- Elizabeth : 2.12 - 8.12
