@@ -11,6 +11,8 @@
 
 [#107](https://github.com/TechnionYP5779/team6/issues/107) Talked about this issue and clarified what we believe it to mean - to find small classes with specific usage, and put them in fluent.ly.
 
+decided to attach a deadline to newly open issues to improve team sync
+
 ### Sprint 1:
 #### 1) need to understand which types of users will use the "parking" project.
 #### 2) need to learn how to set up a server which will save the information about users.
