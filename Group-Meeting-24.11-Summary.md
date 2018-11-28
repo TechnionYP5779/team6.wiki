@@ -13,7 +13,7 @@
 
 decided to attach a deadline to newly open issues to improve team sync
 
-### Sprint 1:
+## Sprint 1:
 #### 1) need to understand which types of users will use the "parking" project.
 #### 2) need to learn how to set up a server which will save the information about users.
 
