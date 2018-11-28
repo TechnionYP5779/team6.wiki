@@ -7,6 +7,7 @@
 # Choices:
 ## Oracle HttpServer: 
 https://docs.oracle.com/javase/8/docs/jre/api/net/httpserver/spec/com/sun/net/httpserver/HttpServer.html
+https://docs.oracle.com/javase/8/docs/jre/api/net/httpserver/spec/com/sun/net/httpserver/package-summary.html
 ## Restful Web Service:
  https://www.stubbornjava.com/posts/lightweight-embedded-java-rest-server-without-a-framework
 ## Apache and/or MySQL:
