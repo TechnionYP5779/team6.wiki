@@ -3,12 +3,14 @@
 * [Instructions for import the "Clean Up Profile" into Eclipse][CleanUp]
 * [Integrate github issues with eclipse][githubIssuesEclipse]
 * [Push Procedure][pushproc]
-* Group meetengs
+* Group Meetings
     * [group meeting 24.11][meeting1]
-
+* Parking Renting Project
+    * [Initial Hierarchical Structure][initial hierarchical structure]
 
 [home]: https://github.com/TechnionYP5779/team6/wiki
 [meeting1]: https://github.com/TechnionYP5779/team6/wiki/Group-Meeting-24.11-Summary
 [CleanUp]: https://github.com/TechnionYP5779/team6/wiki/Instructions-for-import-the-%22Clean-Up-Profile%22-into-Eclipse
 [githubIssuesEclipse]: https://github.com/TechnionYP5779/team6/wiki/Integrate-github-issues-with-eclipse
 [pushproc]: https://github.com/TechnionYP5779/team6/wiki/Push-Procedure
+[initial hierarchical structure]: https://github.com/TechnionYP5779/team6/wiki/Parking-Renting-Project:-An-initial-hierarchical-structure
