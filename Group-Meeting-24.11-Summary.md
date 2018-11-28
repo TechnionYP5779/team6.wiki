@@ -1,6 +1,6 @@
 # What we needed to talk about : 
 ## Clarification regarding current open issues
-## Sprint 0
+## Sprint 0:
 
 ### Open Issues:
 [#38](https://github.com/TechnionYP5779/team6/issues/38) current code coverage is 55.9%, assigned 4 unit tests that should cover the rest. [#135](https://github.com/TechnionYP5779/team6/issues/135) [#141](https://github.com/TechnionYP5779/team6/issues/141) [#143](https://github.com/TechnionYP5779/team6/issues/143) [#144](https://github.com/TechnionYP5779/team6/issues/144)
