@@ -7,7 +7,7 @@
     * [group meeting 24.11][meeting1]
 * Parking Renting Project
     * [Initial Hierarchical Structure][initial hierarchical structure]
-    * [Requirments and Possibilites for a Server] [requirments and possibilites for a server]
+    * [Requirments and Possibilites for a Server]
 
 [home]: https://github.com/TechnionYP5779/team6/wiki
 [meeting1]: https://github.com/TechnionYP5779/team6/wiki/Group-Meeting-24.11-Summary
@@ -15,4 +15,4 @@
 [githubIssuesEclipse]: https://github.com/TechnionYP5779/team6/wiki/Integrate-github-issues-with-eclipse
 [pushproc]: https://github.com/TechnionYP5779/team6/wiki/Push-Procedure
 [initial hierarchical structure]: https://github.com/TechnionYP5779/team6/wiki/Parking-Renting-Project:-An-initial-hierarchical-structure
-[requirments and possibilites for a server]: https://github.com/TechnionYP5779/team6/wiki/Requirments-and-Possibilites-for-a-Server
+[Requirments and Possibilites for a Server]: https://github.com/TechnionYP5779/team6/wiki/Requirments-and-Possibilites-for-a-Server
