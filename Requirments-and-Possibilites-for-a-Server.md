@@ -1,0 +1,16 @@
+# Server requirement:
+
+1. To be able to easily get and send requests.
+2. Local but easily deployable to a remote server.
+3. To be able to test the server.
+
+# Choices:
+## Oracle HttpServer: 
+https://docs.oracle.com/javase/8/docs/jre/api/net/httpserver/spec/com/sun/net/httpserver/HttpServer.html
+## Restful Web Service:
+ https://www.stubbornjava.com/posts/lightweight-embedded-java-rest-server-without-a-framework
+## Apache and/or MySQL:
+ https://www.maketecheasier.com/setup-local-web-server-all-platforms/
+
+# Server Testing:
+https://medium.com/aubergine-solutions/api-testing-using-postman-323670c89f6d
