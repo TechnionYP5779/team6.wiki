@@ -24,4 +24,4 @@ renting at this moment.
 
 * We decided that we will not limit the user to be owner or renter . each user can be both of them . 
 
- 
+ Meeting Duration: 75 minutes.
