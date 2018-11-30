@@ -48,6 +48,11 @@
      - Check whether you need code review.
      - Close the issue.
 
+### what to do if your code dsent fit the standards
+please do not push code that doesnt fit our standards (refactoring and clean up). 
+if you need to push an unfinished code as its needed for another matter,
+create an interface to provide a conntract and push it insted, so others can work.
+dont forget to document your inteface and make it readable.
 
 ## Sprint 0:
 ### STEP A: Choose an Issue
