@@ -6,7 +6,7 @@ We discussed about our backlog for the parking project and decided about the nex
 
 3. Learn about the pose and get operation. learn to perform those action on our server.
 
-4.Implementation for methods in classes : Buyer,seller,parking spot,parking slot.
+ 4. Implementation for methods in classes : Buyer,seller,parking spot,parking slot.
 
 5. Gui
 
