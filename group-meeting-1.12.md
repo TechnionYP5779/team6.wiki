@@ -14,6 +14,8 @@ We discussed about our backlog for the parking project and decided about the nex
 
 7. Cloud storage - transfer the server and the database to cloud
 
+
+
 We decided about the next issues:
 
 1. one for each user story
