@@ -22,6 +22,6 @@ We decided about the next issues:
 
 3. write in wiki our class hierarchy     
  
-4.update our readme
+ 4. update our readme
 
 total time: 1 hour and half
