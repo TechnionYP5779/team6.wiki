@@ -9,6 +9,7 @@
     * [group meeting 1.12 ][meeting3]
 * Parking Renting Project
     * [Initial Hierarchical Structure][initial hierarchical structure]
+    * [Parking Project Class Hierarchy](https://github.com/TechnionYP5779/team6/wiki/Parking-Project-Class-Hierarchy)
     * Server
         * [Requirments and Possibilites for a Server]
         * [Post Request Info and Conventions]
