@@ -13,6 +13,7 @@ correctly.
 ### Headers containing more than 1 words should use underline ("_") to separate words.
 
 ### post request- add a renting spot:
+a json string with the format:
 {"city":"somestring","street":"somestring","start_time":"time string","end_time":"time string","price":"number string","spot_num":"number string"}
 time string is a 24 hour format "xx:xx"
 spot num can me null
