@@ -12,5 +12,10 @@ correctly.
 ### Headers shouldn't have white spaces.
 ### Headers containing more than 1 words should use underline ("_") to separate words.
 
+### post request- add a renting spot:
+{"city":"somestring","street":"somestring","start_time":"time string","end_time":"time string","price":"number string","spot_num":"number string"}
+time string is a 24 hour format "xx:xx"
+spot num can me null
+
 
 #### See also: https://www.w3schools.com/tags/ref_httpmethods.asp
