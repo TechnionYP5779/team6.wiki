@@ -18,7 +18,7 @@ a json string with the format:
 
 * time string is a 24 hour format "xx:xx"
 
-* spot num can me null
+* spot num can be null
 
 
 #### See also: https://www.w3schools.com/tags/ref_httpmethods.asp
