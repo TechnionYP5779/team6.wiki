@@ -15,6 +15,7 @@
     * [frontEnd how-to][frontEnd_how_to]
     * User Stories
         * [Renter Story]
+        * [Owner Story]
  
 [home]: https://github.com/TechnionYP5779/team6/wiki
 [meeting1]: https://github.com/TechnionYP5779/team6/wiki/Group-Meeting-24.11-Summary
@@ -28,3 +29,4 @@
 [Post Request Info and Conventions]: https://github.com/TechnionYP5779/team6/wiki/Post-Request-Info-and-Conventions
 [frontEnd_how_to]: https://github.com/TechnionYP5779/team6/wiki/frontEnd-how-to-with-angular
 [Renter Story]: https://github.com/TechnionYP5779/team6/wiki/Renter-Story
+[Owner Story]: https://github.com/TechnionYP5779/team6/wiki/Owner-Story
