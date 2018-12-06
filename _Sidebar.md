@@ -10,6 +10,7 @@
 * Parking Renting Project
     * [Initial Hierarchical Structure][initial hierarchical structure]
     * [Parking Project Class Hierarchy](https://github.com/TechnionYP5779/team6/wiki/Parking-Project-Class-Hierarchy)
+    * [How to add JSON]
     * Server
         * [Requirments and Possibilites for a Server]
         * [Post Request Info and Conventions]
@@ -31,3 +32,4 @@
 [frontEnd_how_to]: https://github.com/TechnionYP5779/team6/wiki/frontEnd-how-to-with-angular
 [Renter Story]: https://github.com/TechnionYP5779/team6/wiki/Renter-Story
 [Owner Story]: https://github.com/TechnionYP5779/team6/wiki/Owner-Story
+[How to add JSON]: https://github.com/TechnionYP5779/team6/wiki/How-to-add-JSON-external-jar-to-project
