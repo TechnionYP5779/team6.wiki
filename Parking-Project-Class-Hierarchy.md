@@ -18,7 +18,7 @@ Contains all method declarations needed for server communication. It's methods a
 ### User
 Implements both Seller and Buyer interfaces as we decided that a user should be able to both rent to other users and rent from them, hence it's both a buyer and a seller.
 ### ParkingSpot
-Class representing the physical location of a parking spot. This class should contain all attributes relevant to the spot itself, for example it's location, size and owner. An instance of this class can contain multiple rent slots.
+Class representing the physical location of a parking spot. This class should contain all attributes relevant to the spot itself, for example it's location, size and owner. An instance of this class is related to multiple rent slots.
 ### RentSlot
 This class should manage everything related to the renting itself. It includes attributes such as price, time of the week it is being rented and who it's being rented to. It should always belong to a single ParkingSpot instance.  
 The slot itself is a range of hours during a day of the week, representing a weekly renting of the spot during those hours in that day, this period of time is managed by the class Time.
