@@ -24,7 +24,7 @@
 [meeting1]: https://github.com/TechnionYP5779/team6/wiki/Group-Meeting-24.11-Summary
 [meeting2]: https://github.com/TechnionYP5779/team6/wiki/group-meeting-27.11
 [meeting3]: https://github.com/TechnionYP5779/team6/wiki/group-meeting-1.12
-https://github.com/TechnionYP5779/team6/wiki/group-meeting-12.12-with-Boaz
+[meeting4]:https://github.com/TechnionYP5779/team6/wiki/group-meeting-12.12-with-Boaz
 [CleanUp]: https://github.com/TechnionYP5779/team6/wiki/Instructions-for-import-the-%22Clean-Up-Profile%22-into-Eclipse
 [githubIssuesEclipse]: https://github.com/TechnionYP5779/team6/wiki/Integrate-github-issues-with-eclipse
 [pushproc]: https://github.com/TechnionYP5779/team6/wiki/Push-Procedure
