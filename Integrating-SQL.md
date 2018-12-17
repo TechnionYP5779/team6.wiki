@@ -13,6 +13,6 @@ This is needed to run a MySQL database locally, **don't do this part unless you 
 Download the community server [here](https://dev.mysql.com/downloads/) and install it.  
 
 # 4. Verify it is working
-Simply run DBMain.java from the database package in the project, it should be there once the pull request goes through. what it does is read from a table in a remote SQL database and print it, so doing step 3 isn't necessary.  
+Simply run DBMain.java from the database package in the project, it should be there once the pull request goes through. what it does is read from a table in a remote SQL database and print it, so doing step 3 isn't necessary for it to work.  
 If you did it correctly you should see the output from the ParkingSpot table from a remote server (I also apologise for my lack of knowledge in the streets of Haifa and Tel Aviv and in general).  
 If you want to experiment on the remote server just follow the examples in the DBMain class.
