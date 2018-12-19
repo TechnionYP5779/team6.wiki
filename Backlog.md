@@ -1,5 +1,6 @@
 # Backlog
-#### 0.5. fix Backlog
+0.5. fix Backlog
+
 1. Write user stories for renter and owner: Done, see
 
 https://github.com/TechnionYP5779/team6/wiki/Renter-Story
