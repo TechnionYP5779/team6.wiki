@@ -10,7 +10,9 @@ https://github.com/TechnionYP5779/team6/wiki/Owner-Story
 
 3. Learn about the post and get operation. learn to perform those action on our server.: Done, using jetty
 
- 4. Implementation for methods in classes : Buyer,seller,parking spot,parking slot.:
+4. Implementation for methods in classes : Buyer,seller,parking spot,parking slot.:
+
+4.5. fix logout after sign up through Auth0
 
 5. Gui: Partly done.
 
