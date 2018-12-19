@@ -17,6 +17,8 @@ https://github.com/TechnionYP5779/team6/wiki/Owner-Story
 
 4.5. fix logout after sign up through Auth0
 
+4.7. get parking spaces by gps and using map
+
 5. Gui: Partly done.
 
 6. Find an online database for storing the details of the parking spot.
