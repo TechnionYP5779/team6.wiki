@@ -7,7 +7,6 @@
 
 ### STEP B: Work on the Issue
 5. Perform `git pull` - to be in sync with the latest version of the project.
-
 5.5. create a new branch `git branch "branch-name"` and start working on it with
 `git checkout "branch-name"`.
 6. Write the required code according to the issue.
