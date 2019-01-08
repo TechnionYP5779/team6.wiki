@@ -9,7 +9,7 @@
     * [group meeting 27.11][meeting2]
     * [group meeting 1.12 ][meeting3]
     * [group meeting 12.12 with Boaz ][meeting4]
-    * [group meetings 7.1 - 8.1][meeting 5]
+    * [group meetings 7.1 - 8.1][meeting5]
 * Parking Renting Project
     * [Backlog]
     * [Initial Hierarchical Structure][initial hierarchical structure]
