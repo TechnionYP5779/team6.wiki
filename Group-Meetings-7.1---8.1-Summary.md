@@ -17,3 +17,5 @@ Eyal volunteered to write a [wiki](https://github.com/TechnionYP5779/team6/wiki/
 Idan and Michael volunteered to write the reflection ( based on the team members opinions and retrospectives, as discussed in the meeting that took place in 7.1), as can be seen in our presentation.
 
 Idan volunteered to write this [meeting summary](https://github.com/TechnionYP5779/team6/wiki/Group-Meetings-7.1---8.1-Summary).
+
+Not all team members were assigned tasks, because this was done in a short notice, and some of them had lectures and tutorials.
