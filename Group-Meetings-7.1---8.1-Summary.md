@@ -10,6 +10,10 @@ As a follow-up, Michael, Or and Eyal were assigned to investigate the necessary 
 * http://myunity3dwebgldemos.azurewebsites.net/Molecules/Molecules.html ( A similar, **but not the same**, unity application)
 * https://github.com/peterthorsteinson/Molecules
 
-After that, we came to conclusion that this project is feasible and we made another conference call to acknowledge that this is the project we are going for. Eyal volunteered to write a [wiki](https://github.com/TechnionYP5779/team6/wiki/new-project:-molecular-dynamics) about the project.
+After that, we came to conclusion that this project is feasible and we made another conference call to acknowledge that this is the project we are going for.
+
+Eyal volunteered to write a [wiki](https://github.com/TechnionYP5779/team6/wiki/new-project:-molecular-dynamics) about the project.
+
 Idan and Michael volunteered to write the reflection ( based on the team members opinions and retrospectives, as discussed in the meeting that took place in 7.1), as can be seen in our presentation.
-Idan volunteered to write this meeting summary.
+
+Idan volunteered to write this [meeting summary](https://github.com/TechnionYP5779/team6/wiki/Group-Meetings-7.1---8.1-Summary).
