@@ -14,7 +14,7 @@ After that, we came to conclusion that this project is feasible and we made anot
 
 Eyal volunteered to write a [wiki](https://github.com/TechnionYP5779/team6/wiki/new-project:-molecular-dynamics) about the project.
 
-Idan and Michael volunteered to write the reflection ( based on the team members opinions and retrospectives, as discussed in the meeting that took place in 7.1), as can be seen in our presentation.
+Idan and Michael volunteered to write the reflection ( based on the team members opinions and retrospectives, as discussed in the meeting that took place in 7.1), as can be seen in our [presentation](https://github.com/TechnionYP5779/team6/wiki/Sprint-1-Presentation).
 
 Idan volunteered to write this [meeting summary](https://github.com/TechnionYP5779/team6/wiki/Group-Meetings-7.1---8.1-Summary).
 
