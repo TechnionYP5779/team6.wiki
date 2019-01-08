@@ -1,5 +1,5 @@
 # 7.1: 
-After discussing about several ideas, their pros and cons, with Boaz and Yossi, we had a Skype meeting, every team member was present. In the meeting we discussed different projects ideas, different clients, and in the end we decided to reach out to our current client, and several more. We also planned to go to reception hours in the following day, in order to meet with potential clients.
+After discussing about several ideas, their pros and cons, with Boaz and Yossi, we had a Skype meeting, every team member was present. In the meeting we reflected about sprint 1 and the parking project, and discussed different projects ideas and clients. In the end we decided to reach out to our current client, and several more. We also planned to go to reception hours in the following day, in order to meet with potential clients.
 # 8.1:
 We recieved an answer from PHD candidate Rotem Ornai that she would like to be our client, after a quick conference meeting over the phone we decided this project is worth exploring.
 
@@ -11,3 +11,5 @@ As a follow-up, Michael, Or and Eyal were assigned to investigate the necessary 
 * https://github.com/peterthorsteinson/Molecules
 
 After that, we came to conclusion that this project is feasible and we made another conference call to acknowledge that this is the project we are going for. Eyal volunteered to write a [wiki](https://github.com/TechnionYP5779/team6/wiki/new-project:-molecular-dynamics) about the project.
+Idan and Michael volunteered to write the reflection ( based on the team members opinions and retrospectives, as discussed in the meeting that took place in 7.1), as can be seen in our presentation.
+Idan volunteered to write this meeting summary.
