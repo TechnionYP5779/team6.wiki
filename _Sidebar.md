@@ -11,6 +11,7 @@
     * [group meeting 12.12 with Boaz ][meeting4]
     * [group meetings 7.1 - 8.1][meeting5]
 * Parking Renting Project
+    * [Sprint 1 Presentation]
     * [Backlog]
     * [Initial Hierarchical Structure][initial hierarchical structure]
     * [Parking Project Class Hierarchy]
@@ -46,3 +47,4 @@
 [Parking Project Class Hierarchy]: https://github.com/TechnionYP5779/team6/wiki/Parking-Project-Class-Hierarchy
 [Integrating SQL]: https://github.com/TechnionYP5779/team6/wiki/Integrating-SQL
 [Backlog]: https://github.com/TechnionYP5779/team6/wiki/Backlog
+[Sprint 1 Presentation]: https://github.com/TechnionYP5779/team6/wiki/Sprint-1-Presentation
